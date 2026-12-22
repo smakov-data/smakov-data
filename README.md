@@ -13,7 +13,7 @@ My background is analytics consulting: business requirements, KPI frameworks, da
 
 ## Featured projects
 
-### [JobsCable](https://jobscable.com)
+### [JobsCable](https://github.com/smakov-data/jobscable)
 Earnings and job tracker for field technicians, used regularly by 6 people. Daily job log, earnings calendar, analytics and a team dashboard.
 `Supabase` `Postgres RLS` `React` `Cloudflare` · built with OpenAI Codex · source is private
 
